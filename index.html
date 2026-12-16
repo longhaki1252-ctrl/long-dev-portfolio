@@ -1,43 +1,298 @@
 
-<!-- CONTACT -->
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
 
-<section id="contact">
+<title>Long Dev | Portfolio</title>
+
+<style>
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    background: #080808;
+    color: #fff;
+    font-family: Arial, Helvetica, sans-serif;
+    line-height: 1.6;
+}
+
+/* NAVBAR */
+
+header {
+    width: 100%;
+    border-bottom: 1px solid #222;
+    padding: 22px 8%;
+}
+
+nav {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.logo {
+    font-size: 22px;
+    font-weight: bold;
+    letter-spacing: 2px;
+}
+
+nav ul {
+    display: flex;
+    list-style: none;
+    gap: 30px;
+}
+
+nav a {
+    color: #aaa;
+    text-decoration: none;
+    font-size: 14px;
+    transition: 0.3s;
+}
+
+nav a:hover {
+    color: white;
+}
+
+/* HERO */
+
+.hero {
+    min-height: 80vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    padding: 60px 20px;
+}
+
+.tag {
+    color: #888;
+    font-size: 12px;
+    letter-spacing: 4px;
+    margin-bottom: 25px;
+}
+
+.hero h1 {
+    font-size: clamp(40px, 7vw, 76px);
+    line-height: 1.15;
+    margin-bottom: 25px;
+}
+
+.hero p {
+    color: #999;
+    max-width: 550px;
+    font-size: 16px;
+}
+
+.btn {
+    display: inline-block;
+    margin-top: 30px;
+    padding: 12px 28px;
+    border: 1px solid #555;
+    color: white;
+    text-decoration: none;
+    transition: 0.3s;
+}
+
+.btn:hover {
+    background: white;
+    color: black;
+}
+
+/* SECTIONS */
+
+section {
+    padding: 90px 20px;
+    border-top: 1px solid #222;
+    text-align: center;
+}
+
+.section-label {
+    color: #777;
+    font-size: 12px;
+    letter-spacing: 3px;
+    margin-bottom: 15px;
+}
+
+.section-title {
+    font-size: 36px;
+    margin-bottom: 25px;
+}
+
+/* ABOUT */
+
+.about-text {
+    color: #999;
+    max-width: 650px;
+    margin: auto;
+    font-size: 16px;
+}
+
+/* JOB */
+
+.job-card {
+    border: 1px solid #292929;
+    padding: 30px;
+    max-width: 500px;
+    margin: auto;
+    transition: 0.3s;
+}
+
+.job-card:hover {
+    border-color: #777;
+}
+
+.job-card h3 {
+    font-size: 24px;
+    margin-bottom: 10px;
+}
+
+.job-card p {
+    color: #888;
+}
+
+/* FOOTER */
+
+footer {
+    border-top: 1px solid #222;
+    padding: 30px 20px;
+    text-align: center;
+    color: #666;
+    font-size: 12px;
+}
+
+/* MOBILE */
+
+@media (max-width: 600px) {
+
+    header {
+        padding: 18px 5%;
+    }
+
+    nav ul {
+        gap: 15px;
+    }
+
+    nav a {
+        font-size: 12px;
+    }
+
+    .hero {
+        min-height: 75vh;
+    }
+
+    section {
+        padding: 70px 20px;
+    }
+
+    .section-title {
+        font-size: 29px;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<!-- NAVBAR -->
+
+<header>
+    <nav>
+
+        <div class="logo">LONG DEV.</div>
+
+        <ul>
+            <li><a href="#about">About</a></li>
+            <li><a href="#job">Job</a></li>
+        </ul>
+
+    </nav>
+</header>
+
+<!-- HERO -->
+
+<div class="hero">
+
+    <div class="tag">
+        ROBLOX DEVELOPER / BUILDER
+    </div>
+
+    <h1>
+        Building Worlds.<br>
+        Creating Experiences.
+    </h1>
+
+    <p>
+        I'm Long, a Roblox Builder focused on
+        creating environments and worlds for Roblox games.
+    </p>
+
+    <a href="#about" class="btn">
+        Discover More
+    </a>
+
+</div>
+
+<!-- ABOUT ME -->
+
+<section id="about">
 
     <div class="section-label">
-        03 / CONTACT
+        01 / ABOUT ME
     </div>
 
     <h2 class="section-title">
-        Get In Touch.
+        Who Am I?
     </h2>
 
-    <p class="contact-description">
-        Interested in working together?
-        Feel free to contact me.
+    <p class="about-text">
+        I'm Long Dev, a 16-year-old Roblox Developer.
+        My role is Builder. I focus on building environments
+        and creating worlds for Roblox games.
     </p>
 
-    <div class="contact-list">
+</section>
 
-        <div class="contact-item">
-            <span>Discord</span>
-            <p>chao7338</p>
-        </div>
+<!-- JOB -->
 
-        <div class="contact-item">
-            <span>Roblox</span>
-            <a href="https://www.roblox.com/users/4909254375/profile"
-               target="_blank">
-                View Roblox Profile
-            </a>
-        </div>
+<section id="job">
 
-        <div class="contact-item">
-            <span>Email</span>
-            <a href="mailto:longhaki05@gmail.com">
-                longhaki05@gmail.com
-            </a>
-        </div>
+    <div class="section-label">
+        02 / MY JOB
+    </div>
+
+    <h2 class="section-title">
+        What I Do.
+    </h2>
+
+    <div class="job-card">
+
+        <h3>Roblox Developer</h3>
+
+        <p>Role: Builder</p>
+
+        <p>Specialization: Environment Building</p>
 
     </div>
 
 </section>
+
+<!-- FOOTER -->
+
+<footer>
+
+    <p>© 2026 LONG DEV. ALL RIGHTS RESERVED.</p>
+
+</footer>
+
+</body>
+</html>
